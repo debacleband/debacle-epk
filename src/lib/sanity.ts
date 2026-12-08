@@ -87,7 +87,7 @@ export interface Video {
   url: string;
 }
 
-export interface ReviewVideo {
+export interface ReviewVideos {
   _key: string;
   title: string;
   desc?: string;
@@ -110,6 +110,7 @@ export interface Contact {
   tiktok?: string;
   facebook?: string;
   appleMusic?: string;
+  youtube?: string;
 }
 
 export interface EPK {
@@ -119,12 +120,13 @@ export interface EPK {
   heroImage?: any;
   biography?: any[];
   onlinePresence?: any[];
+  itws?: any[];
   reviews?: any[];
   live?: any[];
   tracks?: Track[];
   photos?: any[];
   videos?: Video[];
-  reviewVideos?: ReviewVideo[];
+  reviewVideos?: ReviewVideos[];
   pressQuotes?: PressQuote[];
   contact?: Contact;
 }
